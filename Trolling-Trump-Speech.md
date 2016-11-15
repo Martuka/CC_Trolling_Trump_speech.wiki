@@ -1,5 +1,3 @@
-Welcome to the CC_Trolling_Trump_speech wiki!
-
 Trolling Trump Speech is a web application that can modify and save captions directly
 from Youtube videos. You can troll Donald Trump speeches by modifying the Youtube
 subtitles of his videos.
