@@ -9,24 +9,4 @@ Interested by forms of political communication and the relationship between info
 
 This project is aimed at those who have a bit of troll in them.
 
-Sources of inspiration
 
-Filter Trump — Chrome extension by Rob Spectre
-Trump Filter is a Chrome extension that searches the web pages you visit for references
-to Donald Trump. It then makes those references disappear with three adjustable levels
-of severity. This Chrome extension will identify parts of a web page likely to contain
-Donald Trump and erase them from the Internet.
-http://trumpfilter.com/
-https://chrome.google.com/webstore/detail/trump-filter/lhondapiaknegjpellpodegmeonigji
-c
-Trump Trump Block Trump content — App by furtiv
-Trump Trump is a content blocker that filters out links, websites and photos that contain
-the word Trump.
-http://furtiv.com/trump-trump/
-Trolls for Trump By Andrew Marantz
-Meet Mike Cernovich, the meme mastermind of the alt-right.
-Article appears in The New Yorker of the October 31, 2016
-http://www.newyorker.com/magazine/2016/10/31/trolls-for-trump
-Zuckifier by Sam Lavigne
-Zuckifier uses RiTa to do text analysis.
-http://rednoise.org/rita/gallery/Zuckifier/
